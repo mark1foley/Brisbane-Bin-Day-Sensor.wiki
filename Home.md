@@ -1,6 +1,4 @@
-# SEQ Councils Waste Collection API Patterns
-
-Supporting other SEQ Councils is currently a work-in-progress.  Some research has been done and below is summary of the findings
+# Councils Waste Collection API Patterns
 
 ## Pattern 1: Open Data (CKAN) - Currently Supported
 - **Brisbane City Council:** `data.brisbane.qld.gov.au` (Suburb / Street / House lookup + Zone codes)

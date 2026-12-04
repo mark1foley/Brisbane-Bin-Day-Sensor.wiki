@@ -1,6 +1,6 @@
 # Councils Waste Collection API Patterns
 
-This integration only supports Councils that publish the required data via a supported and documented API.
+This integration only supports Councils that publish the required data themselves via a supported and documented API.
 
 It does not use screen scaping techniques or third party datasets. FYI there is already a HA integration called hacs_waste_collection_schedule ([https://github.com/mampfes/hacs_waste_collection_schedule/tree/master](https://github.com/mark1foley/Brisbane-Bin-Day-Sensor/issues/url)) that uses these kind of techniques extensively and consequently supports a much larger collection of Councils.
 

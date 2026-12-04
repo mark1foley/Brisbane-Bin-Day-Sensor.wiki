@@ -1,4 +1,4 @@
-# Councils Waste Collection API Patterns
+# Council Waste Collection API Patterns
 
 This integration only supports Councils that publish the required data themselves via a supported and documented API.
 

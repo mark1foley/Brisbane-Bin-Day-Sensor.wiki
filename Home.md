@@ -22,12 +22,12 @@ It does not use screen scaping techniques or third party datasets. FYI there is 
   - Native SR: EPSG:7856 (pass `inSR=4326` for WGS84 coordinates)
 
 ## Pattern 3: Granicus / Undocumented Web Backend - Will Not Be Supported
-- **Gold Coast:** Granicus / OpenCities lookup widget
-- **Redland:** Granicus site redirecting to third-party LoopedIn/ImpactApps widget (`https://impactapps.com.au`)
+- **Gold Coast City Council:** Granicus / OpenCities lookup widget
+- **Redland City Council:** Granicus site redirecting to third-party LoopedIn/ImpactApps widget (`https://impactapps.com.au`)
 - **Noosa Shire Council:** Noosa's separate [Waste Services mapping page](https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Bin-collection-days&ved=2ahUKEwijwYXt1bqYAxVzjGMGHe3uI7sQy_kOegYIAggVEAk&opi=89978449&cd&psig=AOvVaw1rAV0nt7zknC_mGnxlPr6b&ust=1796505287123000) renders its interactive map using a hosted ArcGIS Online but the backend/API queries are undocumented
 
 ## Pattern 4: No Public API - Closed web lookups or static content only - Will Not Be Supported
-- **Ipswich**
-- **Scenic Rim**
-- **Lockyer Valley**
-
+- **Ipswich City Council**
+- **Scenic Rim Regional Council**
+- **Lockyer Valley Regional Council**
+- **Somerset Regional Council**

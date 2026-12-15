@@ -5,9 +5,8 @@
 | **Council** | Logan City Council |
 | **Website** | <https://www.logan.qld.gov.au> |
 | **Open data portal** | <https://data-logancity.opendata.arcgis.com> |
-| **Supported since** | v3.1.0 |
-| **Current data source since** | v3.1.0 |
-| **Data platform** | ArcGIS Online – Feature Service REST API |
+| **Supported since** | v3.1.1 |
+| **Current data source since** | v3.1.1 |
 | **Licence** | The hub lists CC BY 3.0 AU in its metadata but shows the licence as "Custom License" |
 | **Sensors available** | Normal, Recycle |
 
@@ -55,6 +54,10 @@ Fields used:
 - **Commercial properties:** the dataset includes Council-serviced commercial properties as well as domestic ones.
 - **Update frequency:** the dataset description says it is updated quarterly.
 
+## What can I do to help?
+
+Contact Logan City Council and ask them to publish the **kerbside clean-up schedule** through their open data hub as a data service, the same way they publish the bin collection data – not only as a downloadable file. That would allow a kerbside sensor to be added for Logan.
+
 ## Verification
 
 - 13 Grenville St, Springwood (Tuesday, Week 1) – integration dates match Council's MyLogan lookup on 8 December 2026: green Tuesday 8 December, recycling Tuesday 15 December.
@@ -63,4 +66,4 @@ Fields used:
 
 | Version | Change |
 |---|---|
-| 3.1.0 | Logan City Council supported (bin collections only) |
+| 3.1.1 | Logan City Council supported (bin collections only) |

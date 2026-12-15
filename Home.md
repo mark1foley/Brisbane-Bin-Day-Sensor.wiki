@@ -27,16 +27,27 @@ Each Council's page explains where the information comes from, anything to be aw
 
 These South East Queensland Councils have been looked at but don't yet publish the information the integration needs.
 
-| Council                                         | What's missing                                                                                                                           | What can I do to help?                                                                                                           |
-| ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Sunshine Coast Council](Sunshine-Coast-Council) | Recycling and garden organics weeks aren't included in Council's published data – only general waste ([details](Sunshine-Coast-Council)) | Contact the Council and ask them to add recycling and garden organics collections to their existing *Bin Collection Days* data |
-| Gold Coast City Council                         | Bin days are only available through the lookup on Council's website                                                                      | Contact the Council and request that they publish waste collection data                                                          |
-| Redland City Council                            | Bin days are only available through a third-party app                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
-| Noosa Shire Council                             | Bin days are shown on Council's online map, but the information isn't published as open data                                             | Contact the Council and request that they publish waste collection data                                                          |
-| Ipswich City Council                            | Bin days are only available through Council's website                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
-| Scenic Rim Regional Council                     | Bin days are only available through Council's website                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
-| Lockyer Valley Regional Council                 | Bin days are only available through Council's website                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
-| Somerset Regional Council                       | Bin days are only available through Council's website                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
+### Councils with their own open data service
+
+These Councils already publish open data, but not the waste collection information the integration needs.
+
+| Council | What's missing | What can I do to help? |
+|---|---|---|
+| [Sunshine Coast Council](Sunshine-Coast-Council) | Recycling and garden organics weeks aren't included in Council's published data – only general waste | Contact the Council and ask them to add recycling and garden organics collections to their existing *Bin Collection Days* data |
+| [City of Gold Coast](City-of-Gold-Coast) | Bin days are only available through the lookup on Council's website                                                                      | Contact the Council and request that they publish waste collection data                                                          |
+| [Redland City Council](Redland-City-Council) | Bin days are only available through a third-party app                                                                                    | Contact the Council and request that they publish waste collection data                                                          |
+
+### Councils without their own open data service
+
+These Councils don't have their own open data service (some publish a few datasets through the national data.gov.au site, but no waste collection information).
+
+| Council | What's missing | What can I do to help? |
+|---|---|---|
+| [Noosa Shire Council](Noosa-Shire-Council) | Bin days are shown on Council's online map, but the information isn't published as open data                                             | Contact the Council and request they establish an open data service and publish waste collection data |
+| [Ipswich City Council](Ipswich-City-Council) | Bin days are only available through Council's website                                                                                    | Contact the Council and request they establish an open data service and publish waste collection data |
+| [Scenic Rim Regional Council](Scenic-Rim-Regional-Council) | Bin days are only available through Council's website                                                                                    | Contact the Council and request they establish an open data service and publish waste collection data |
+| [Lockyer Valley Regional Council](Lockyer-Valley-Regional-Council) | Bin days are only available through Council's website                                                                                    | Contact the Council and request they establish an open data service and publish waste collection data |
+| [Somerset Regional Council](Somerset-Regional-Council) | Bin days are only available through Council's website                                                                                    | Contact the Council and request they establish an open data service and publish waste collection data |
 
 Councils outside South East Queensland are welcome too, as long as they publish the information below.
 

@@ -7,7 +7,6 @@
 | **Open data portal** | <https://data.sunshinecoast.qld.gov.au> |
 | **Supported since** | Not supported (assessed December 2026) |
 | **Current data source since** | n/a |
-| **Data platform** | ArcGIS Server (self-hosted) – MapServer REST API |
 | **Licence** | Not confirmed |
 | **Sensors available** | None |
 
@@ -90,6 +89,10 @@ Council's [bin collection days](https://www.sunshinecoast.qld.gov.au/living-and-
 
 - **What would make it supportable:** publish the recycling and garden organics bin services in the Bin Collection Days layer (`DomesticBinCollectionDays_SCRC`). The existing `Week` field could then show which fortnight each is collected – the layer already has everything else the integration needs.
 - **Query performance:** queries with `returnGeometry=false` and a filter on the correct case (street names are mixed case, e.g. `Crescent Rd`) return instantly. Queries that return geometry are very large (about 850 KB for one suburb), and the ArcGIS query page's builder upper-cases values, so its queries match nothing and can run for many minutes.
+
+## What can I do to help?
+
+Contact Sunshine Coast Council and ask them to **add recycling and garden organics collections to their existing *Bin Collection Days* data** – including which week (1 or 2) each is collected. The data already has a field for the week; only the general waste (weekly) collections are currently included. With that one change, Sunshine Coast could be supported.
 
 ## Verification
 

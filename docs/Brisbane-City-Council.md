@@ -7,7 +7,6 @@
 | **Open data portal** | <https://data.brisbane.qld.gov.au> |
 | **Supported since** | 1.20220507.01 (first release) |
 | **Current data source since** | v3.0.0 |
-| **Data platform** | Opendatasoft – Explore API v2.1 |
 | **Licence** | Creative Commons Attribution 4.0 (CC BY 4.0) |
 | **Sensors available** | Normal, Recycle, Kerbside |
 
@@ -61,6 +60,10 @@ Fields used:
 - **Units:** all units at a street address share the same collections, so only the house number is selected. The `property_id` of any unit (or the base property) at that address is stored.
 - **`collection_zone` attribute (deprecated):** the Bin Collection Calendar does not include the collection zone, so this attribute has been `null` since v3.0.0. It will be removed in a future release.
 - **House number suffixes:** the dataset has a `house_number_suffix` field (e.g. `14A`) that is not currently used.
+
+## What can I do to help?
+
+Nothing is needed – Brisbane City Council publishes everything the integration uses. If your bin days ever look wrong, compare them with Council's own bin day lookup and [report an issue](https://github.com/mark1foley/Brisbane-Bin-Day-Sensor/issues).
 
 ## Verification
 

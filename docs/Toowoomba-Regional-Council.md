@@ -5,8 +5,8 @@
 | **Council** | Toowoomba Regional Council |
 | **Website** | <https://www.tr.qld.gov.au> |
 | **Open data portal** | Council ArcGIS Server – <https://maps.tr.qld.gov.au/arcgis/rest/services/External> |
-| **Supported since** | v3.2.0 |
-| **Current data source since** | v3.2.0 |
+| **Supported since** | v3.2.1 |
+| **Current data source since** | v3.2.1 |
 | **Licence** | Not confirmed |
 | **Sensors available** | Normal, Recycle |
 
@@ -67,4 +67,4 @@ Contact Toowoomba Regional Council and ask them to **publish their waste collect
 
 | Version | Change |
 |---|---|
-| 3.2.0 | Toowoomba Regional Council supported (bin collections only) |
+| 3.2.1 | Toowoomba Regional Council supported (bin collections only) |

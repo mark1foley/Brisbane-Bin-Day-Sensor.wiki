@@ -5,9 +5,8 @@
 | **Council** | City of Moreton Bay |
 | **Website** | <https://www.moretonbay.qld.gov.au> |
 | **Open data portal** | <https://datahub.moretonbay.qld.gov.au> |
-| **Supported since** | v3.1.0 |
-| **Current data source since** | v3.1.0 |
-| **Data platform** | ArcGIS Online – Feature Service REST API |
+| **Supported since** | v3.1.1 |
+| **Current data source since** | v3.1.1 |
 | **Licence** | Not specified (data.gov.au lists the licence as "Not Specified") |
 | **Sensors available** | Normal, Recycle |
 
@@ -57,6 +56,10 @@ Fields used:
 - **Geometry:** the service returns parcel polygons even when asked not to (`returnGeometry=false` is ignored). The integration uses distinct-value queries for the configuration lists, which never return geometry.
 - **No published reference date:** see Recycling week above.
 
+## What can I do to help?
+
+Contact the City of Moreton Bay and ask them to add a **reference date for the recycling week** to the description of their *MBRC Property Waste Collections* dataset – for example, "WEEK 1 is the week starting Monday 13 July 2026". Logan City Council already does this for its dataset. It would remove the need for the integration to rely on a date worked out from Council's bin day lookup.
+
 ## Verification
 
 Anchor checked against Council's bin day lookup on 6 December 2026 – recycling and green dates matched for all six properties:
@@ -74,4 +77,4 @@ Anchor checked against Council's bin day lookup on 6 December 2026 – recycling
 
 | Version | Change |
 |---|---|
-| 3.1.0 | City of Moreton Bay supported (bin collections only) |
+| 3.1.1 | City of Moreton Bay supported (bin collections only) |
